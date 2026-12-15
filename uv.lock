@@ -4,11 +4,11 @@ requires-python = "==3.13.*"
 
 [[package]]
 name = "adaptix"
-version = "3.0.0b11"
+version = "3.0.0b13"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/58/ea/f55d4de521cb237b1dd9c4a21c6ae3885d21b4f90130d15fd88020d6d1ca/adaptix-3.0.0b11.tar.gz", hash = "sha256:3d3d660d97d9e1a85d133b181fdac8a200ff3185422fdf686601bc9ed0017162", size = 134021, upload-time = "2025-05-09T14:51:09.977Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ac/50/345a6469ac5353717f018c99777896d9fade3348e7e848ecba5dad93a913/adaptix-3.0.0b13.tar.gz", hash = "sha256:1a4364a52c29651235060b52a7772d45d1f6b5b1f94fffde8813cfcdb6828aa8", size = 131020, upload-time = "2026-12-14T17:09:30.425Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/76/70/b087e09db584c2718cfff4a354c98dfac1844e7e7d0c75dc38685823eec1/adaptix-3.0.0b11-py3-none-any.whl", hash = "sha256:5afa7197d1a084fc93da852bf58194de4a1c506caa3f5889c9953a27ce515bda", size = 179291, upload-time = "2025-05-09T14:51:08.288Z" },
+    { url = "https://files.pythonhosted.org/packages/31/44/d879e3cdc75fe32a0cf96a0bcc772ef9c6515707d6a656036cb10fc2f7f4/adaptix-3.0.0b13-py3-none-any.whl", hash = "sha256:8b507e6b7081ad03cb41cee926f2826730fd2bc0378e5d0b09edd4e69f60b034", size = 190044, upload-time = "2026-12-14T17:09:28.616Z" },
 ]
 
 [[package]]
@@ -186,7 +186,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "adaptix", specifier = "==3.0.0b11" },
+    { name = "adaptix", specifier = "==3.0.0b13" },
     { name = "cosmic-ray", marker = "extra == 'dev'", specifier = "==8.4.*" },
     { name = "cyclopts", specifier = "==4.20.*" },
     { name = "dishka", specifier = "==1.8.*" },
