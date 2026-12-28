@@ -187,7 +187,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "adaptix", specifier = "==3.0.0b11" },
-    { name = "cosmic-ray", marker = "extra == 'dev'", specifier = "==8.4.*" },
+    { name = "cosmic-ray", marker = "extra == 'dev'", specifier = "==8.10.*" },
     { name = "cyclopts", specifier = "==4.20.*" },
     { name = "dishka", specifier = "==1.8.*" },
     { name = "dishka-cyclopts", specifier = "==1.0.*" },
@@ -212,7 +212,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "cosmic-ray"
-version = "8.4.6"
+version = "8.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -229,9 +229,9 @@ dependencies = [
     { name = "toml" },
     { name = "yattag" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/28/fe/3ae2caf974a5ffe7411dccd4d067f3b3b06f2fe655097be959bf2c9cf571/cosmic_ray-8.4.6.tar.gz", hash = "sha256:2b9a72d2aec3480608a7d665fd6637133a75963472dec42e2de4afb69f0665f9", size = 1642209, upload-time = "2026-04-02T13:36:29.92Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c8/db/20f189104c5d4a90481ef0474b49e63d32eb27d2c51d0363a5ed87a5983b/cosmic_ray-8.10.0.tar.gz", hash = "sha256:991c503589fac2ec40d850b7d94f741c635403b9efa4a6d144e77ace4f2703c4", size = 1687395, upload-time = "2026-12-27T15:08:05.29Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9b/45/f78505d164e38a1bf00bd2ec8f54f340969c61c4d2486aaa2e18090a1ccf/cosmic_ray-8.4.6-py3-none-any.whl", hash = "sha256:448af7e6aa365bdbb254106b907a677950fc785f7745ab9a659d4735285bb307", size = 59932, upload-time = "2026-04-02T13:36:28.388Z" },
+    { url = "https://files.pythonhosted.org/packages/61/7c/2ffe475128a7433b34dac3136bff18cdca5665c561718448841e03a5d7d4/cosmic_ray-8.10.0-py3-none-any.whl", hash = "sha256:775b367a482b7ce368d3fce5ba26c0ba6c7370a03cf47a7785062529b5239fcf", size = 66036, upload-time = "2026-12-27T15:08:03.786Z" },
 ]
 
 [[package]]
